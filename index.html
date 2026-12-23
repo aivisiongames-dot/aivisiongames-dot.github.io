@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIVision Games</title>
+<meta name="description" content="AIVision is a small indie game studio. Our latest game is Robo Christ, a 16-bit endless boss-rush platformer for Android.">
+<link rel="icon" href="favicon.png">
+<style>
+@font-face{font-family:"Press Start 2P";src:url(PressStart2P-Regular.ttf) format("truetype");font-display:swap}
+:root{--bg:#0e0818;--panel:#1a1028;--line:#3a2a58;--gold:#ffd84a;--cyan:#40f0ff;--text:#efe8ff;--dim:#b8a8d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg) radial-gradient(ellipse at top,#2a1450 0,transparent 60%) no-repeat;color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--cyan)}
+.pix{font-family:"Press Start 2P",monospace;letter-spacing:.5px}
+header{max-width:960px;margin:0 auto;padding:22px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font-size:18px;color:var(--gold);text-decoration:none}
+nav a{font-size:9px;color:var(--dim);text-decoration:none;margin-left:18px}
+nav a:hover{color:var(--gold)}
+main{max-width:960px;margin:0 auto;padding:0 20px 40px}
+.hero{text-align:center;padding:40px 0 30px}
+.hero h1{font-size:clamp(20px,5vw,34px);color:var(--gold);margin:0 0 18px;line-height:1.4}
+.hero p{max-width:620px;margin:0 auto;color:var(--dim)}
+section{margin-top:44px}
+.game{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.game img.banner{display:block;width:100%;height:auto}
+.game .body{padding:24px}
+.game h2{font-size:18px;color:var(--gold);margin:0 0 6px}
+.tag{font-size:8px;color:var(--bg);background:var(--cyan);padding:4px 7px;border-radius:4px;display:inline-block;margin-bottom:14px}
+.quote{font-size:11px;color:var(--cyan);margin:6px 0 16px;line-height:1.8}
+ul{padding-left:20px}
+li{margin:4px 0}
+.shots{display:flex;gap:12px;overflow-x:auto;padding:4px 0 10px;scroll-snap-type:x mandatory}
+.shots img{flex:0 0 auto;width:180px;height:320px;border-radius:12px;border:1px solid var(--line);scroll-snap-align:start}
+.btn{display:inline-block;font-size:10px;padding:14px 18px;border-radius:10px;background:var(--gold);color:#1a1028;text-decoration:none;margin:8px 8px 0 0}
+.btn.alt{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.note{font-size:14px;color:var(--dim)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h2{font-size:14px;color:var(--gold);margin:0 0 12px}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 20px;text-align:center;font-size:13px;color:var(--dim)}
+footer a{margin:0 8px}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo pix" href="./">AIVision</a>
+  <nav class="pix"><a href="#games">GAMES</a><a href="#contact">CONTACT</a><a href="privacy.html">PRIVACY</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <h1 class="pix">AIVision Games</h1>
+    <p>We're a small independent game studio making retro-styled games with a strange sense of humour.</p>
+  </div>
+
+  <section id="games">
+    <article class="game">
+      <img class="banner" src="robochrist-banner.jpg" width="1024" height="500" alt="Robo Christ title art: a robotic savior with a halo over a neon city">
+      <div class="body">
+        <h2 class="pix">Robo Christ</h2>
+        <span class="tag pix">ANDROID · COMING SOON</span>
+        <p class="quote pix">He died for your sins.<br>They rebuilt him anyway.</p>
+        <p>It's 2099 and Sin City never sleeps. The megacorps built new gods of their own: MAMMON, GLUTTRON, SLOTH.EXE and SERAPH.EXE. Robo Christ is a 16-bit action platformer that never ends. Run, jump and blast holy light through a neon city until you fall. One life, no refunds.</p>
+        <ul>
+          <li>Endless run with random boss fights every few blocks</li>
+          <li>Upgrade your miracles: boot thrusters, Trinity Beam, Charged Smite, Halo Shield and more</li>
+          <li>Suits, beam colours, auras and handheld themes to unlock</li>
+          <li>A new Daily Run every day, plus 15 awards to earn</li>
+          <li>Move, resize and rotate the on-screen controls</li>
+        </ul>
+        <div class="shots" aria-label="Robo Christ screenshots">
+          <img src="1_title.jpg" width="360" height="640" alt="Robo Christ title screen on a retro handheld" loading="lazy">
+          <img src="2_run.jpg" width="360" height="640" alt="Running through the neon city firing holy light" loading="lazy">
+          <img src="3_boss.jpg" width="360" height="640" alt="Boss fight against GLUTTRON, a vending-machine robot" loading="lazy">
+          <img src="4_seraph.jpg" width="360" height="640" alt="Boss fight against SERAPH.EXE, a winged machine angel" loading="lazy">
+          <img src="5_wardrobe.jpg" width="360" height="640" alt="The wardrobe with unlockable suits and beam colours" loading="lazy">
+        </div>
+        <p class="note">Free to play with optional ads. A one-time Remove Ads purchase turns them off. Cosmetics never make you stronger.</p>
+        <a class="btn alt pix" href="privacy.html">PRIVACY POLICY</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="contact" class="card">
+    <h2 class="pix">Contact &amp; support</h2>
+    <p>Questions, bug reports or business enquiries: <a href="mailto:Ai.Vision.Games@gmail.com">Ai.Vision.Games@gmail.com</a></p>
+    <p>Watch us build games live on <a href="https://www.twitch.tv/AIVisionGames" rel="noopener">Twitch</a>.</p>
+  </section>
+</main>
+<footer>
+  © 2026 AIVision LLC
+  <br><a href="privacy.html">Robo Christ privacy policy</a><a href="mailto:Ai.Vision.Games@gmail.com">Contact</a>
+</footer>
+</body>
+</html>
